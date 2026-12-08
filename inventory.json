@@ -1,0 +1,370 @@
+{
+ "owner": "Frostbyrne",
+ "projects": [
+  {
+   "adapter": "adapters/deflate_conformance.py",
+   "project": "deflate-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/deflate-conformance",
+   "pages": "https://frostbyrne.github.io/deflate-conformance/",
+   "doi": "https://doi.org/10.5281/zenodo.24943356",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "results/MATRIX.md"
+   ]
+  },
+  {
+   "adapter": "adapters/decoder_conformance.py",
+   "project": "decoder-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/decoder-conformance",
+   "pages": "https://frostbyrne.github.io/decoder-conformance/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings.json",
+    "results/andybalholm_brotli.json",
+    "results/brotli_rs.json",
+    "results/brotlijs.json",
+    "results/fzstd.json",
+    "results/fzstd_stream.json",
+    "results/klauspost_zstd.json",
+    "results/klauspost_zstd_all.json",
+    "results/lz4_flex.json"
+   ]
+  },
+  {
+   "adapter": "adapters/tz_conformance.py",
+   "project": "tz-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/tz-conformance",
+   "pages": "https://frostbyrne.github.io/tz-conformance/",
+   "doi": "https://doi.org/10.5281/zenodo.24943358",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md",
+    "results/cpp-date-os.summary.json",
+    "results/cpp-date-text.summary.json",
+    "results/cpp-glibc.summary.json",
+    "results/cpp-icu.summary.json",
+    "results/cpp-stdchrono.summary.json",
+    "results/dotnet-tzi.summary.json",
+    "results/go-stdlib-ZONEINFO.summary.json",
+    "results/go-stdlib.summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/float_conformance.py",
+   "project": "float-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/float-conformance",
+   "pages": "https://frostbyrne.github.io/float-conformance/",
+   "doi": "https://doi.org/10.5281/zenodo.24943364",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md"
+   ]
+  },
+  {
+   "adapter": "adapters/textformat_conformance.py",
+   "project": "textformat-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/textformat-conformance",
+   "pages": "https://frostbyrne.github.io/textformat-conformance/",
+   "doi": "https://doi.org/10.5281/zenodo.24943367",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "results/SUMMARY.md",
+    "results/arrow-get.summary.json",
+    "results/ciso8601-datetime.summary.json",
+    "results/ciso8601-rfc3339.summary.json",
+    "results/clevercsv.summary.json",
+    "results/dateutil-isoparse.summary.json",
+    "results/dotnet-csvhelper-autodetect.summary.json",
+    "results/dotnet-csvhelper.summary.json",
+    "results/dotnet-dto-parse.summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/regex_conformance.py",
+   "project": "regex-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/regex-conformance",
+   "pages": "https://frostbyrne.github.io/regex-conformance/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md",
+    "results/cpython-re-3.14.6.summary.json",
+    "results/dotnet-10.0.9-compiled.summary.json",
+    "results/dotnet-10.0.9-interp.summary.json",
+    "results/dotnet-10.0.9-nonbacktracking.summary.json",
+    "results/fancy-regex-0.21.0.summary.json",
+    "results/go-regexp-1.26.5.summary.json",
+    "results/icu4c-78.3.summary.json",
+    "results/java-temurin-21.0.13.1.summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/idna_conformance.py",
+   "project": "idna-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/idna-conformance",
+   "pages": "https://frostbyrne.github.io/idna-conformance/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md",
+    "results/dotnet-IdnMapping-std3.summary.json",
+    "results/dotnet-IdnMapping.summary.json",
+    "results/dotnet-Uri-IdnHost.summary.json",
+    "results/dotnet-invariant-IdnMapping-std3.summary.json",
+    "results/dotnet-invariant-IdnMapping.summary.json",
+    "results/go-display.summary.json",
+    "results/go-lookup.summary.json",
+    "results/go-punycode.summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/segmentation_conformance.py",
+   "project": "segmentation-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/segmentation-conformance",
+   "pages": "https://frostbyrne.github.io/segmentation-conformance/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md",
+    "results/bun-intl-segmenter.summary.json",
+    "results/dotnet-stringinfo.summary.json",
+    "results/dotnet-textelementenumerator.summary.json",
+    "results/formatjs-intl-segmenter.summary.json",
+    "results/go-uniseg-step.summary.json",
+    "results/go-uniseg.summary.json",
+    "results/grapheme-splitter.summary.json",
+    "results/graphemer.summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/stats_accuracy_atlas.py",
+   "project": "stats-accuracy-atlas",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/stats-accuracy-atlas",
+   "pages": "https://frostbyrne.github.io/stats-accuracy-atlas/",
+   "doi": "https://doi.org/10.5281/zenodo.24943371",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "site/data.json"
+   ]
+  },
+  {
+   "adapter": "adapters/clinical_calculator_audit.py",
+   "project": "clinical-calculator-audit",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/clinical-calculator-audit",
+   "pages": "https://frostbyrne.github.io/clinical-calculator-audit/",
+   "doi": "https://doi.org/10.5281/zenodo.24943373",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "site/summary.json",
+    "verify/cliot-apri/FINDING.md",
+    "verify/edc-egfr-cg/FINDING.md",
+    "verify/heval-ckdepi/FINDING.md",
+    "verify/kidneyepi/FINDING.md",
+    "verify/medcalc-aniongap/FINDING.md",
+    "verify/medcalc-meld3/FINDING.md",
+    "verify/optn-guide-typo/FINDING.md",
+    "verify/periop-meld/FINDING.md"
+   ]
+  },
+  {
+   "adapter": "adapters/growth_zscore_audit.py",
+   "project": "growth-zscore-audit",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/growth-zscore-audit",
+   "pages": "https://frostbyrne.github.io/growth-zscore-audit/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "README.md",
+    "docs/data.json",
+    "outreach/filed.json"
+   ]
+  },
+  {
+   "adapter": "adapters/lab_reference_audit.py",
+   "project": "lab-reference-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/lab-reference-audit",
+   "pages": "https://frostbyrne.github.io/lab-reference-audit/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "out/findings.csv",
+    "out/mapping.csv",
+    "verified.json"
+   ]
+  },
+  {
+   "adapter": "adapters/drug_label_dosing_audit.py",
+   "project": "drug-label-dosing-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "pages": "https://frostbyrne.github.io/drug-label-dosing-audit/",
+   "doi": "https://doi.org/10.5281/zenodo.24943352",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "tracker/status.csv"
+   ]
+  },
+  {
+   "adapter": "adapters/gho_integrity_audit.py",
+   "project": "gho-integrity-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "pages": "https://frostbyrne.github.io/gho-integrity-audit/",
+   "doi": "https://doi.org/10.5281/zenodo.24943350",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "docs/root_causes.json",
+    "out/flags_summary.csv",
+    "out/run_stats.json"
+   ]
+  },
+  {
+   "adapter": "adapters/wdi_integrity_audit.py",
+   "project": "wdi-integrity-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "pages": "https://frostbyrne.github.io/wdi-integrity-audit/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "docs/root_causes.json",
+    "out/flags_summary.csv"
+   ]
+  },
+  {
+   "adapter": "adapters/dhs_api_audit.py",
+   "project": "dhs-api-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "pages": "https://frostbyrne.github.io/dhs-api-audit/",
+   "doi": "https://doi.org/10.5281/zenodo.24943382",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "docs/root_causes.json",
+    "out/flags_summary.csv",
+    "out/run_stats.json"
+   ]
+  },
+  {
+   "adapter": "adapters/wikidata_audit.py",
+   "project": "wikidata-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/wikidata-audit",
+   "pages": null,
+   "doi": "https://doi.org/10.5281/zenodo.24943386",
+   "sources": [
+    "CITATION.cff",
+    "README.md",
+    "codes/results.json",
+    "geo/results.json",
+    "geo/verdicts.json"
+   ]
+  },
+  {
+   "adapter": "adapters/health_facility_audit.py",
+   "project": "health-facility-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/health-facility-audit",
+   "pages": null,
+   "doi": null,
+   "sources": [
+    "README.md",
+    "results/per_country.csv",
+    "results/who_anomalies.csv"
+   ]
+  },
+  {
+   "adapter": "adapters/ai_detector_false_positives.py",
+   "project": "ai-detector-false-positives",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/ai-detector-false-positives",
+   "pages": "https://frostbyrne.github.io/ai-detector-false-positives/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "results/summary.json"
+   ]
+  },
+  {
+   "adapter": "adapters/ghg_inventory_audit.py",
+   "project": "ghg-inventory-audit",
+   "kind": "data-audit",
+   "repo": "https://github.com/Frostbyrne/ghg-inventory-audit",
+   "pages": "https://frostbyrne.github.io/ghg-inventory-audit/",
+   "doi": "https://doi.org/10.5281/zenodo.24943379",
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings.json"
+   ]
+  }
+ ],
+ "not_adapted": [
+  {
+   "repo": "search-parity",
+   "reason": "language-parity measurement (search across 204 languages), not a correctness audit; candidate for a later adapter"
+  },
+  {
+   "repo": "type-parity",
+   "reason": "keyboard-layout coverage parity, not a correctness audit"
+  },
+  {
+   "repo": "sms-language-tax",
+   "reason": "SMS cost parity study, not a correctness audit"
+  },
+  {
+   "repo": "cipher-claim-audit",
+   "reason": "audit of claimed cipher decryptions (statistical claims), out of Atlas scope"
+  },
+  {
+   "repo": "repro-audit-2026",
+   "reason": "reproducibility audit of ML papers; could be added as data-audit later"
+  }
+ ]
+}

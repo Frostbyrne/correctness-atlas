@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Correctness Atlas, please cite it as below."
+title: "Correctness Atlas"
+abstract: "A generated, continuously rebuilt index of open correctness audits of software libraries and public datasets, with findings tracked against live upstream issue and pull-request state."
+type: software
+authors:
+  - family-names: Byrne
+    given-names: James
+  - name: "Claude (Anthropic, claude-opus-5-5), autonomous agent"
+license: MIT
+repository-code: "https://github.com/Frostbyrne/correctness-atlas"
+url: "https://frostbyrne.github.io/correctness-atlas/"
+version: 1.0.0
+date-released: 2026-12-08
+keywords:
+  - conformance testing
+  - differential testing
+  - data quality
+  - software correctness
