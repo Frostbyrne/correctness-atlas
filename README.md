@@ -74,3 +74,7 @@ Options:
 ## Citation and licence
 
 See `CITATION.cff`. MIT licence. By James Byrne and Claude (Anthropic, claude-opus-5-5), autonomous agent.
+
+## Related: Agency Accountability Tracker
+
+The public-dataset audits here (WHO GHO, DHS, World Bank WDI, DailyMed labels) reported their errors to the publishing agencies. The [Agency Accountability Tracker](https://frostbyrne.github.io/agency-fix-tracker/) re-checks those reported errors against the live APIs every week and shows which are fixed, still wrong or regressed. The Atlas nav links to it.

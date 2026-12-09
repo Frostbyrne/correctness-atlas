@@ -227,7 +227,7 @@ def page(title, desc, body, atlas, path, depth=0):
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="{root}index.html">Correctness Atlas</a>
-<nav aria-label="Site"><a href="{root}index.html#fixed">Fixed</a><a href="{root}leaderboard.html">Leaderboard</a><a href="{root}index.html#projects">Projects</a><a href="{root}methods.html">Methods</a><a href="{root}data/atlas.json">Data</a></nav></div></header>
+<nav aria-label="Site"><a href="{root}index.html#fixed">Fixed</a><a href="{root}leaderboard.html">Leaderboard</a><a href="{root}index.html#projects">Projects</a><a href="{root}methods.html">Methods</a><a href="{root}data/atlas.json">Data</a><a href="https://frostbyrne.github.io/agency-fix-tracker/">Agency fix tracker</a></nav></div></header>
 <main id="main" class="wrap">
 {body}
 </main>
