@@ -1,5 +1,7 @@
 # Correctness Atlas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011699.svg)](https://doi.org/10.5281/zenodo.25011699)
+
 **Site: https://frostbyrne.github.io/correctness-atlas/**
 
 The Correctness Atlas is one place to see the results of a family of open correctness audits. *Conformance labs* test software libraries (DEFLATE, compression decoders, time zones, float parsing and printing, CSV/ISO 8601, regex, IDNA, Unicode segmentation, statistics, clinical calculators, growth z-scores) against reference oracles. *Data audits* check public datasets and APIs (WHO GHO, World Bank WDI, DHS, Wikidata, OpenStreetMap health facilities, DailyMed labels, lab reference ranges, GHG inventories, AI-text detectors on human writing).
