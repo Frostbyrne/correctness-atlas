@@ -49,7 +49,9 @@ def collect(fetch):
     filed = {}
     for m in re.finditer(r"^\|[^|]*\|\s*[\w.-]+/([\w.-]+)\s*\|([^|]*)\|", outreach, re.M):
         if "filed" in m.group(2).lower() and "not filed" not in m.group(2).lower():
-            filed.setdefault(m.group(1).lower(), []).extend(C.urls_in(m.group(2)))
+            # only the filed issue itself (first link); later links in the row are follow-ups such as a fix PR
+            # that covers just some of the findings, which are linked per row in CLASSIFICATION.md instead
+            filed.setdefault(m.group(1).lower(), []).extend(C.urls_in(m.group(2))[:1])
     t = C.find_table(cls, "id", "engine", "status", "summary")
     for r in C.table_dicts(t) if t else []:
         fid = C.strip_md(r["id"]).strip()
