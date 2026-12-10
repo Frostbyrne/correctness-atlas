@@ -162,6 +162,21 @@
    ]
   },
   {
+   "adapter": "adapters/geodesy_conformance.py",
+   "project": "geodesy-conformance",
+   "kind": "conformance",
+   "repo": "https://github.com/Frostbyrne/geodesy-conformance",
+   "pages": "https://frostbyrne.github.io/geodesy-conformance/",
+   "doi": null,
+   "sources": [
+    "CITATION.cff",
+    "OUTREACH.md",
+    "README.md",
+    "findings/CLASSIFICATION.md",
+    "results/*.summary.json"
+   ]
+  },
+  {
    "adapter": "adapters/stats_accuracy_atlas.py",
    "project": "stats-accuracy-atlas",
    "kind": "conformance",
