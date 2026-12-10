@@ -62,7 +62,8 @@ def collect(fetch):
         title = C.strip_md(r["summary"])[:300]
         ev = fetch.blob("findings/CLASSIFICATION.md")
         if st.startswith("NEW"):
-            urls = filed.get(VENUE.get(eng, eng).lower(), [])
+            # a fix PR/issue linked on the row itself (e.g. "NEW, FIXED upstream [199](...)") takes precedence
+            urls = C.urls_in(st_raw) or filed.get(VENUE.get(eng, eng).lower(), [])
             status = C.status_from_urls(urls, default="new") if urls else "unfiled"
             rec["findings"].append(C.finding(f"formula-{fid}", eng, title, sev, status, urls, ev))
         else:  # KNOWN / PARTLY KNOWN: independently rediscovered prior reports
