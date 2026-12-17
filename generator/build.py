@@ -201,7 +201,7 @@ def finalize_status(f):
                            wontfix if upstream declined, new if reported, unfiled if not reported.
     """
     f["project_status"] = ps = f["status"]
-    ev = verified_fix(f)
+    ev = None if f.get("partial_fix") else verified_fix(f)
     f["fix_evidence"] = None
     f["fix_note"] = None
     if f["origin"] == "documented":
@@ -221,7 +221,9 @@ def finalize_status(f):
             f["status"] = "new"
         else:
             f["status"] = "unfiled"
-        if not ev:
+        if f.get("partial_fix"):
+            f["fix_note"] = "partly fixed upstream; part of the finding still reproduces on the fixed release"
+        elif not ev:
             closed = [u for u in f["upstream"] if u["github"] and not u["comment"]
                       and u["state"] == "closed" and u["reason"] == "completed"]
             if closed:

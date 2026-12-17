@@ -68,6 +68,8 @@ def collect(fetch):
             urls = C.urls_in(st_raw) or filed.get(VENUE.get(eng, eng).lower(), [])
             status = C.status_from_urls(urls, default="new") if urls else "unfiled"
             rec["findings"].append(C.finding(f"formula-{fid}", eng, title, sev, status, urls, ev))
+            if "PARTLY FIXED" in st:
+                rec["findings"][-1]["partial_fix"] = True  # the upstream release fixed only part of it
         else:  # KNOWN / PARTLY KNOWN: independently rediscovered prior reports
             urls = C.urls_in(st_raw)
             rec["findings"].append(C.finding(f"formula-{fid}", eng, title, sev,
